@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="AdminInventory.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ChatModule.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="CustomerAppointment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="CustomerProducts.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="NotificationsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="OptometristConsultations.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="OptometristDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="OptometristPrescriptions.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="PaymentMethodForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="QRCodeForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="QuantityPickerForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Reasoninputdialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ReceptionistInventory.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ReceptionistSearch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AdminDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AdminPatient.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AdminConsultation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AdminSales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AdminReports.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ReceptionistPatient.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ReceptionistSales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="SetScheduleForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="SignUp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
